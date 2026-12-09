@@ -1,7 +1,7 @@
 # 📊 Rapport d'Audit IPTV Autopilot
 
-**Dernière exécution :** 08/12/2026 à 22:43:06  
-**Chaînes 100 % opérationnelles :** 🟢 **1368 flux vérifiés**  
+**Dernière exécution :** 09/12/2026 à 08:14:32  
+**Chaînes 100 % opérationnelles :** 🟢 **1379 flux vérifiés**  
 
 ---
 
@@ -9,14 +9,14 @@
 
 | Module | Fichier M3U | Nombre de Chaînes Actives |
 | :--- | :--- | :---: |
-| 🇫🇷 **France & TNT** | `playlists/france.m3u` | 🟢 **208** |
-| 🎬 **Cinéma & Films** | `playlists/cinema.m3u` | 🟢 **61** |
+| 🇫🇷 **France & TNT** | `playlists/france.m3u` | 🟢 **207** |
+| 🎬 **Cinéma & Films** | `playlists/cinema.m3u` | 🟢 **62** |
 | ⚽ **Sports** | `playlists/sports.m3u` | 🟢 **50** |
 | 📺 **Séries & Fictions** | `playlists/series.m3u` | 🟢 **9** |
-| 📰 **Actualités & Infos** | `playlists/news.m3u` | 🟢 **135** |
-| 🎵 **Musique** | `playlists/music.m3u` | 🟢 **78** |
-| 👶 **Jeunesse & Dessins Animés** | `playlists/kids.m3u` | 🟢 **15** |
-| 🌐 **Toutes les Chaînes** | `playlists/all.m3u` | 🟢 **1368** |
+| 📰 **Actualités & Infos** | `playlists/news.m3u` | 🟢 **133** |
+| 🎵 **Musique** | `playlists/music.m3u` | 🟢 **81** |
+| 👶 **Jeunesse & Dessins Animés** | `playlists/kids.m3u` | 🟢 **16** |
+| 🌐 **Toutes les Chaînes** | `playlists/all.m3u` | 🟢 **1379** |
 
 ---
 
@@ -24,23 +24,23 @@
 
 | Chaîne | Catégorie | Pays | Latence |
 | :--- | :--- | :---: | :---: |
-| 6ter (720p) | General | FR | 2254 ms |
-| AB1 (720p) | General | FR | 2009 ms |
-| Action (540p) | Movies | FR | 2224 ms |
-| ADN TV+ (720p) | General | FR | 1356 ms |
-| Africa 24 English (1080p) | General | FR | 3004 ms |
-| Africanews English (720p) | News | FR | 1579 ms |
-| Africanews English (720p) | News | FR | 2839 ms |
-| Africanews French (720p) | News | FR | 734 ms |
-| Alpe d’Huez TV (720p) [Not 24/7] | General | FR | 3040 ms |
-| Animaux (720p) | Documentary | FR | 2234 ms |
-| Antenne Réunion (720p) [Not 24/7] | General | FR | 8276 ms |
-| arte (1080p) | General | FR | 1985 ms |
-| Automoto la chaine (720p) | Sports | FR | 2227 ms |
-| BFM2 (1080p) | News | FR | 1333 ms |
-| BFM Business (576p) | News | FR | 1286 ms |
-| BFM Lyon (576p) | News | FR | 1062 ms |
-| BFM TV (1080p) | News | FR | 1666 ms |
-| BFM TV (576p) | News | FR | 1347 ms |
-| Boomerang HD (720p) | General | FR | 1550 ms |
-| Brionnais TV (720p) | General | FR | 2726 ms |
+| 6ter (720p) | General | FR | 1793 ms |
+| AB1 (720p) | General | FR | 1639 ms |
+| Action (540p) | Movies | FR | 1793 ms |
+| ADN TV+ (720p) | General | FR | 1085 ms |
+| Africa 24 English (1080p) | General | FR | 2374 ms |
+| Africanews English (720p) | News | FR | 1049 ms |
+| Africanews English (720p) | News | FR | 2612 ms |
+| Africanews French (720p) | News | FR | 1044 ms |
+| Alpe d’Huez TV (720p) [Not 24/7] | General | FR | 2339 ms |
+| Animaux (720p) | Documentary | FR | 1800 ms |
+| Antenne Réunion (720p) [Not 24/7] | General | FR | 7171 ms |
+| arte (1080p) | General | FR | 1634 ms |
+| Automoto la chaine (720p) | Sports | FR | 1738 ms |
+| BFM2 (1080p) | News | FR | 1009 ms |
+| BFM Business (576p) | News | FR | 1130 ms |
+| BFM Lyon (576p) | News | FR | 1089 ms |
+| BFM TV (1080p) | News | FR | 1418 ms |
+| BFM TV (576p) | News | FR | 1207 ms |
+| Boomerang HD (720p) | General | FR | 1371 ms |
+| Brionnais TV (720p) | General | FR | 2250 ms |
